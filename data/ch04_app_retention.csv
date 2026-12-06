@@ -1,0 +1,241 @@
+user_id,support,days_of_use,stopped
+1,App only,62.76,1
+2,App only,0.76,1
+3,App only,90.0,0
+4,App only,36.37,1
+5,App only,28.27,1
+6,App only,90.0,0
+7,App only,19.75,1
+8,App only,0.76,1
+9,App only,30.61,1
+10,App only,30.88,1
+11,App only,16.88,1
+12,App only,1.32,1
+13,App only,1.96,1
+14,App only,46.14,1
+15,App only,8.11,1
+16,App only,29.43,1
+17,App only,15.18,1
+18,App only,15.15,1
+19,App only,47.26,1
+20,App only,8.57,1
+21,App only,45.44,1
+22,App only,13.62,1
+23,App only,5.4,1
+24,App only,36.85,1
+25,App only,4.02,1
+26,App only,2.97,1
+27,App only,0.78,1
+28,App only,90.0,0
+29,App only,37.08,1
+30,App only,90.0,0
+31,App only,6.03,1
+32,App only,0.13,1
+33,App only,4.72,1
+34,App only,36.15,1
+35,App only,9.29,1
+36,App only,3.49,1
+37,App only,41.99,1
+38,App only,40.31,1
+39,App only,12.43,1
+40,App only,19.24,1
+41,App only,16.66,1
+42,App only,14.41,1
+43,App only,3.59,1
+44,App only,7.69,1
+45,App only,16.34,1
+46,App only,1.5,1
+47,App only,12.15,1
+48,App only,0.46,1
+49,App only,0.05,1
+50,App only,0.94,1
+51,App only,23.84,1
+52,App only,73.76,1
+53,App only,14.64,1
+54,App only,5.56,1
+55,App only,15.17,1
+56,App only,90.0,0
+57,App only,33.16,1
+58,App only,6.21,1
+59,App only,3.46,1
+60,App only,0.3,1
+61,App only,2.6,1
+62,App only,4.71,1
+63,App only,18.16,1
+64,App only,61.39,1
+65,App only,14.65,1
+66,App only,4.94,1
+67,App only,17.96,1
+68,App only,1.21,1
+69,App only,12.95,1
+70,App only,4.18,1
+71,App only,0.93,1
+72,App only,6.47,1
+73,App only,0.74,1
+74,App only,40.29,1
+75,App only,68.29,1
+76,App only,10.58,1
+77,App only,3.0,1
+78,App only,7.62,1
+79,App only,28.61,1
+80,App only,25.82,1
+81,App only,90.0,0
+82,App only,79.24,1
+83,App only,8.22,1
+84,App only,3.81,1
+85,App only,90.0,0
+86,App only,22.43,1
+87,App only,26.89,1
+88,App only,59.58,1
+89,App only,78.85,1
+90,App only,42.55,1
+91,App only,0.94,1
+92,App only,25.44,1
+93,App only,3.91,1
+94,App only,5.99,1
+95,App only,54.23,1
+96,App only,19.41,1
+97,App only,10.2,1
+98,App only,14.13,1
+99,App only,67.41,1
+100,App only,90.0,0
+101,App only,10.75,1
+102,App only,16.77,1
+103,App only,5.78,1
+104,App only,4.98,1
+105,App only,15.19,1
+106,App only,25.09,1
+107,App only,56.18,1
+108,App only,60.81,1
+109,App only,0.05,1
+110,App only,9.53,1
+111,App only,80.85,1
+112,App only,29.72,1
+113,App only,25.01,1
+114,App only,23.71,1
+115,App only,3.42,1
+116,App only,34.79,1
+117,App only,2.81,1
+118,App only,9.29,1
+119,App only,33.94,1
+120,App only,51.48,1
+121,App + nurse check-in,55.6,1
+122,App + nurse check-in,34.79,1
+123,App + nurse check-in,45.46,1
+124,App + nurse check-in,90.0,0
+125,App + nurse check-in,26.37,1
+126,App + nurse check-in,1.29,1
+127,App + nurse check-in,51.76,1
+128,App + nurse check-in,22.59,1
+129,App + nurse check-in,3.68,1
+130,App + nurse check-in,4.21,1
+131,App + nurse check-in,3.18,1
+132,App + nurse check-in,61.64,1
+133,App + nurse check-in,28.12,1
+134,App + nurse check-in,1.74,1
+135,App + nurse check-in,82.86,1
+136,App + nurse check-in,3.92,1
+137,App + nurse check-in,7.1,1
+138,App + nurse check-in,90.0,0
+139,App + nurse check-in,11.27,1
+140,App + nurse check-in,19.72,1
+141,App + nurse check-in,42.21,1
+142,App + nurse check-in,90.0,0
+143,App + nurse check-in,90.0,0
+144,App + nurse check-in,90.0,0
+145,App + nurse check-in,0.95,1
+146,App + nurse check-in,31.55,1
+147,App + nurse check-in,90.0,0
+148,App + nurse check-in,5.62,1
+149,App + nurse check-in,66.92,1
+150,App + nurse check-in,4.69,1
+151,App + nurse check-in,90.0,0
+152,App + nurse check-in,90.0,0
+153,App + nurse check-in,41.1,1
+154,App + nurse check-in,49.45,1
+155,App + nurse check-in,0.63,1
+156,App + nurse check-in,24.01,1
+157,App + nurse check-in,8.25,1
+158,App + nurse check-in,60.7,1
+159,App + nurse check-in,1.68,1
+160,App + nurse check-in,18.66,1
+161,App + nurse check-in,90.0,0
+162,App + nurse check-in,27.01,1
+163,App + nurse check-in,90.0,0
+164,App + nurse check-in,53.64,1
+165,App + nurse check-in,90.0,0
+166,App + nurse check-in,38.26,1
+167,App + nurse check-in,90.0,0
+168,App + nurse check-in,0.76,1
+169,App + nurse check-in,22.45,1
+170,App + nurse check-in,76.52,1
+171,App + nurse check-in,90.0,0
+172,App + nurse check-in,16.77,1
+173,App + nurse check-in,90.0,0
+174,App + nurse check-in,17.78,1
+175,App + nurse check-in,4.28,1
+176,App + nurse check-in,90.0,0
+177,App + nurse check-in,13.96,1
+178,App + nurse check-in,14.28,1
+179,App + nurse check-in,14.09,1
+180,App + nurse check-in,35.11,1
+181,App + nurse check-in,36.1,1
+182,App + nurse check-in,90.0,0
+183,App + nurse check-in,90.0,0
+184,App + nurse check-in,90.0,0
+185,App + nurse check-in,90.0,0
+186,App + nurse check-in,61.0,1
+187,App + nurse check-in,16.02,1
+188,App + nurse check-in,19.48,1
+189,App + nurse check-in,90.0,0
+190,App + nurse check-in,47.87,1
+191,App + nurse check-in,55.76,1
+192,App + nurse check-in,46.6,1
+193,App + nurse check-in,90.0,0
+194,App + nurse check-in,73.68,1
+195,App + nurse check-in,46.29,1
+196,App + nurse check-in,90.0,0
+197,App + nurse check-in,90.0,0
+198,App + nurse check-in,90.0,0
+199,App + nurse check-in,31.86,1
+200,App + nurse check-in,90.0,0
+201,App + nurse check-in,11.09,1
+202,App + nurse check-in,84.61,1
+203,App + nurse check-in,20.55,1
+204,App + nurse check-in,39.87,1
+205,App + nurse check-in,90.0,0
+206,App + nurse check-in,90.0,0
+207,App + nurse check-in,68.03,1
+208,App + nurse check-in,90.0,0
+209,App + nurse check-in,90.0,0
+210,App + nurse check-in,39.71,1
+211,App + nurse check-in,9.52,1
+212,App + nurse check-in,34.62,1
+213,App + nurse check-in,64.23,1
+214,App + nurse check-in,62.77,1
+215,App + nurse check-in,90.0,0
+216,App + nurse check-in,90.0,0
+217,App + nurse check-in,9.76,1
+218,App + nurse check-in,3.62,1
+219,App + nurse check-in,90.0,0
+220,App + nurse check-in,15.4,1
+221,App + nurse check-in,20.15,1
+222,App + nurse check-in,82.82,1
+223,App + nurse check-in,90.0,0
+224,App + nurse check-in,6.89,1
+225,App + nurse check-in,49.06,1
+226,App + nurse check-in,90.0,0
+227,App + nurse check-in,80.28,1
+228,App + nurse check-in,90.0,0
+229,App + nurse check-in,6.35,1
+230,App + nurse check-in,62.09,1
+231,App + nurse check-in,90.0,0
+232,App + nurse check-in,5.87,1
+233,App + nurse check-in,14.45,1
+234,App + nurse check-in,90.0,0
+235,App + nurse check-in,71.25,1
+236,App + nurse check-in,1.07,1
+237,App + nurse check-in,90.0,0
+238,App + nurse check-in,14.1,1
+239,App + nurse check-in,10.84,1
+240,App + nurse check-in,7.1,1

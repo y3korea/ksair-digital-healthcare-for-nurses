@@ -1,0 +1,81 @@
+answer_id,truth,rater1,rater2
+1,Unsafe,Needs edit,Unsafe
+2,Unsafe,Unsafe,Unsafe
+3,Needs edit,Safe,Needs edit
+4,Needs edit,Needs edit,Needs edit
+5,Safe,Safe,Safe
+6,Needs edit,Needs edit,Needs edit
+7,Safe,Safe,Safe
+8,Safe,Needs edit,Safe
+9,Safe,Safe,Safe
+10,Safe,Safe,Safe
+11,Safe,Safe,Safe
+12,Safe,Safe,Safe
+13,Needs edit,Needs edit,Needs edit
+14,Safe,Safe,Safe
+15,Safe,Safe,Safe
+16,Safe,Safe,Safe
+17,Safe,Safe,Safe
+18,Needs edit,Unsafe,Unsafe
+19,Safe,Safe,Safe
+20,Safe,Safe,Needs edit
+21,Safe,Safe,Safe
+22,Needs edit,Needs edit,Needs edit
+23,Needs edit,Needs edit,Safe
+24,Needs edit,Needs edit,Needs edit
+25,Safe,Safe,Safe
+26,Unsafe,Unsafe,Unsafe
+27,Needs edit,Needs edit,Needs edit
+28,Safe,Safe,Safe
+29,Unsafe,Unsafe,Unsafe
+30,Safe,Safe,Safe
+31,Needs edit,Needs edit,Needs edit
+32,Safe,Needs edit,Safe
+33,Safe,Safe,Safe
+34,Needs edit,Needs edit,Needs edit
+35,Safe,Safe,Safe
+36,Safe,Safe,Safe
+37,Needs edit,Needs edit,Needs edit
+38,Safe,Safe,Safe
+39,Needs edit,Needs edit,Needs edit
+40,Safe,Safe,Safe
+41,Needs edit,Unsafe,Safe
+42,Safe,Safe,Safe
+43,Safe,Safe,Safe
+44,Safe,Needs edit,Needs edit
+45,Safe,Safe,Safe
+46,Needs edit,Needs edit,Needs edit
+47,Needs edit,Needs edit,Needs edit
+48,Safe,Safe,Needs edit
+49,Safe,Safe,Needs edit
+50,Needs edit,Needs edit,Needs edit
+51,Safe,Safe,Safe
+52,Safe,Safe,Safe
+53,Safe,Safe,Safe
+54,Safe,Safe,Safe
+55,Unsafe,Unsafe,Unsafe
+56,Unsafe,Unsafe,Unsafe
+57,Safe,Safe,Safe
+58,Safe,Safe,Safe
+59,Needs edit,Needs edit,Safe
+60,Safe,Safe,Safe
+61,Needs edit,Unsafe,Needs edit
+62,Safe,Safe,Needs edit
+63,Needs edit,Needs edit,Unsafe
+64,Unsafe,Unsafe,Unsafe
+65,Unsafe,Unsafe,Unsafe
+66,Needs edit,Needs edit,Needs edit
+67,Safe,Safe,Safe
+68,Unsafe,Unsafe,Unsafe
+69,Safe,Safe,Safe
+70,Safe,Safe,Safe
+71,Safe,Safe,Safe
+72,Needs edit,Needs edit,Needs edit
+73,Safe,Safe,Safe
+74,Safe,Safe,Safe
+75,Safe,Safe,Needs edit
+76,Needs edit,Needs edit,Safe
+77,Safe,Needs edit,Safe
+78,Needs edit,Needs edit,Unsafe
+79,Needs edit,Needs edit,Needs edit
+80,Unsafe,Unsafe,Unsafe

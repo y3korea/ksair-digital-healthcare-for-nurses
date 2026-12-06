@@ -1,0 +1,201 @@
+patient_id,group,days,event
+1,Usual care,180.0,0
+2,Usual care,180.0,0
+3,Usual care,58.38,1
+4,Usual care,104.56,1
+5,Usual care,180.0,0
+6,Usual care,180.0,0
+7,Usual care,180.0,0
+8,Usual care,152.64,1
+9,Usual care,180.0,0
+10,Usual care,47.13,1
+11,Usual care,107.61,1
+12,Usual care,83.79,1
+13,Usual care,180.0,0
+14,Usual care,160.26,1
+15,Usual care,180.0,0
+16,Usual care,180.0,0
+17,Usual care,180.0,0
+18,Usual care,180.0,0
+19,Usual care,68.93,1
+20,Usual care,180.0,0
+21,Usual care,180.0,0
+22,Usual care,180.0,0
+23,Usual care,61.76,1
+24,Usual care,180.0,0
+25,Usual care,180.0,0
+26,Usual care,74.31,1
+27,Usual care,146.7,1
+28,Usual care,53.52,1
+29,Usual care,180.0,0
+30,Usual care,180.0,0
+31,Usual care,180.0,0
+32,Usual care,13.13,1
+33,Usual care,19.96,1
+34,Usual care,180.0,0
+35,Usual care,143.96,1
+36,Usual care,180.0,0
+37,Usual care,180.0,0
+38,Usual care,180.0,0
+39,Usual care,180.0,0
+40,Usual care,138.56,1
+41,Usual care,180.0,0
+42,Usual care,180.0,0
+43,Usual care,144.4,1
+44,Usual care,180.0,0
+45,Usual care,180.0,0
+46,Usual care,180.0,0
+47,Usual care,10.68,1
+48,Usual care,180.0,0
+49,Usual care,49.96,1
+50,Usual care,52.51,1
+51,Usual care,180.0,0
+52,Usual care,180.0,0
+53,Usual care,54.45,1
+54,Usual care,84.06,1
+55,Usual care,180.0,0
+56,Usual care,102.89,1
+57,Usual care,180.0,0
+58,Usual care,180.0,0
+59,Usual care,180.0,0
+60,Usual care,180.0,0
+61,Usual care,42.42,1
+62,Usual care,180.0,0
+63,Usual care,180.0,0
+64,Usual care,180.0,0
+65,Usual care,180.0,0
+66,Usual care,1.17,1
+67,Usual care,180.0,0
+68,Usual care,180.0,0
+69,Usual care,8.78,1
+70,Usual care,24.08,1
+71,Usual care,180.0,0
+72,Usual care,180.0,0
+73,Usual care,19.43,1
+74,Usual care,180.0,0
+75,Usual care,153.48,1
+76,Usual care,180.0,0
+77,Usual care,180.0,0
+78,Usual care,140.49,1
+79,Usual care,180.0,0
+80,Usual care,180.0,0
+81,Usual care,180.0,0
+82,Usual care,180.0,0
+83,Usual care,180.0,0
+84,Usual care,180.0,0
+85,Usual care,180.0,0
+86,Usual care,180.0,0
+87,Usual care,21.84,1
+88,Usual care,51.82,1
+89,Usual care,145.28,1
+90,Usual care,180.0,0
+91,Usual care,152.75,1
+92,Usual care,180.0,0
+93,Usual care,180.0,0
+94,Usual care,180.0,0
+95,Usual care,180.0,0
+96,Usual care,48.47,1
+97,Usual care,180.0,0
+98,Usual care,74.45,1
+99,Usual care,180.0,0
+100,Usual care,180.0,0
+101,RPM,180.0,0
+102,RPM,180.0,0
+103,RPM,180.0,0
+104,RPM,180.0,0
+105,RPM,180.0,0
+106,RPM,180.0,0
+107,RPM,180.0,0
+108,RPM,180.0,0
+109,RPM,180.0,0
+110,RPM,180.0,0
+111,RPM,180.0,0
+112,RPM,180.0,0
+113,RPM,156.67,1
+114,RPM,180.0,0
+115,RPM,180.0,0
+116,RPM,180.0,0
+117,RPM,180.0,0
+118,RPM,4.69,1
+119,RPM,166.56,1
+120,RPM,38.84,1
+121,RPM,180.0,0
+122,RPM,180.0,0
+123,RPM,180.0,0
+124,RPM,80.87,1
+125,RPM,180.0,0
+126,RPM,180.0,0
+127,RPM,180.0,0
+128,RPM,180.0,0
+129,RPM,180.0,0
+130,RPM,180.0,0
+131,RPM,5.37,1
+132,RPM,114.53,1
+133,RPM,180.0,0
+134,RPM,108.69,1
+135,RPM,180.0,0
+136,RPM,180.0,0
+137,RPM,180.0,0
+138,RPM,180.0,0
+139,RPM,0.51,1
+140,RPM,118.57,1
+141,RPM,180.0,0
+142,RPM,180.0,0
+143,RPM,53.76,1
+144,RPM,114.64,1
+145,RPM,180.0,0
+146,RPM,180.0,0
+147,RPM,17.68,1
+148,RPM,180.0,0
+149,RPM,180.0,0
+150,RPM,7.43,1
+151,RPM,180.0,0
+152,RPM,180.0,0
+153,RPM,84.05,1
+154,RPM,180.0,0
+155,RPM,180.0,0
+156,RPM,60.46,1
+157,RPM,29.13,1
+158,RPM,180.0,0
+159,RPM,180.0,0
+160,RPM,180.0,0
+161,RPM,180.0,0
+162,RPM,180.0,0
+163,RPM,180.0,0
+164,RPM,125.04,1
+165,RPM,180.0,0
+166,RPM,180.0,0
+167,RPM,180.0,0
+168,RPM,180.0,0
+169,RPM,180.0,0
+170,RPM,180.0,0
+171,RPM,180.0,0
+172,RPM,180.0,0
+173,RPM,53.01,1
+174,RPM,180.0,0
+175,RPM,134.48,1
+176,RPM,180.0,0
+177,RPM,180.0,0
+178,RPM,180.0,0
+179,RPM,180.0,0
+180,RPM,180.0,0
+181,RPM,93.27,1
+182,RPM,180.0,0
+183,RPM,180.0,0
+184,RPM,180.0,0
+185,RPM,180.0,0
+186,RPM,166.82,1
+187,RPM,66.81,1
+188,RPM,180.0,0
+189,RPM,180.0,0
+190,RPM,180.0,0
+191,RPM,180.0,0
+192,RPM,68.41,1
+193,RPM,180.0,0
+194,RPM,180.0,0
+195,RPM,180.0,0
+196,RPM,180.0,0
+197,RPM,180.0,0
+198,RPM,180.0,0
+199,RPM,180.0,0
+200,RPM,180.0,0
