@@ -21,7 +21,7 @@ df = pd.read_csv(url)
 | `ch02_resp_rate_missing_wide.csv` | 200 x 19 | Respiratory rate for 200 patients x 18 time points as recorded, with values missing not at random (blank = not recorded). |
 | `ch02_resp_rate_true_wide.csv` | 200 x 19 | The same 200 x 18 respiratory-rate series before any values were removed (the "truth" used to judge imputation methods). |
 | `ch03_home_weight_telemonitoring.csv` | 10,800 x 4 | Daily home body weight for 120 heart-failure patients over 90 days; decompensation_day is blank when no event occurred. |
-| `ch03_rpm_trial_time_to_event.csv` | 200 x 4 | Simulated RPM vs usual-care trial (n = 200): days to first HF hospitalisation, censored at 180 days (event = 1 if hospitalised). |
+| `ch03_rpm_trial_time_to_event.csv` | 200 x 4 | Simulated RPM vs usual-care trial (n = 200): days to first HF hospitalization, censored at 180 days (event = 1 if hospitalized). |
 | `ch04_adherence_weekly.csv` | 1,920 x 4 | Weekly medication adherence (1 = took >= 80% of doses) for 160 patients over 12 weeks, reminder app vs control (long format, for GEE). |
 | `ch04_app_retention.csv` | 240 x 4 | Days of app use until stopping for 240 users, app only vs app + nurse check-in, censored at 90 days. |
 | `ch05_vital_signs_news2.csv` | 1,500 x 10 | Vital signs, NEWS2 score and band, and 24-h deterioration for 1,500 ward patients. |
@@ -31,7 +31,7 @@ df = pd.read_csv(url)
 | `ch08_patient_records_k_anonymity.csv` | 1,200 x 4 | 1,200 patient records with quasi-identifiers (age, sex, 5-digit area code, diagnosis) for the k-anonymity exercise. |
 | `ch09_eheals_survey.csv` | 400 x 12 | eHEALS item responses (Q1-Q8, 1-5), total score, age and education for 400 adults. |
 | `ch10_competency_pre_post.csv` | 120 x 4 | Digital competency scores before and after a course for 60 intervention and 60 control students. |
-| `ch11_hospital_at_home.csv` | 600 x 6 | 600 older adults randomised to hospital at home vs inpatient care: length of stay, 30-day readmission, delirium, cost (USD). |
+| `ch11_hospital_at_home.csv` | 600 x 6 | 600 older adults randomized to hospital at home vs inpatient care: length of stay, 30-day readmission, delirium, cost (USD). |
 | `ch12_dcbti_engagement.csv` | 400 x 6 | 400 trial participants: arm, baseline ISI, change, modules completed. complier_latent is the simulated (normally unobservable) complier status. |
 | `ch12_dcbti_trials_meta.csv` | 10 x 5 | Ten simulated digital CBT-I trials (mean difference in ISI, SE, weight) for the random-effects meta-analysis. |
 | `ch13_ai_answer_ratings.csv` | 80 x 4 | 80 AI answers: simulated true category and the ratings of two nurses (Safe / Needs edit / Unsafe). |
@@ -64,4 +64,4 @@ df = pd.read_csv(url)
 - `ch14_ehr_downtime_daily.csv`: `date`, `weekday`, `events`
 - `ch14_phishing_campaigns.csv`: `Campaign`, `Emails sent`, `Clicked`, `Click rate (%)`, `95% CI low`, `95% CI high`
 
-Licence: same as the repository. If you use these data, cite the book (see `CITATION.cff`).
+License: same as the repository. If you use these data, cite the book (see `CITATION.cff`).
