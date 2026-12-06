@@ -49,7 +49,7 @@ Tested with Python 3.12 and 3.13.
 - All notebooks use **simulated data created for teaching** with a fixed seed. Results illustrate methods only and must **not** be cited as research findings.
 - The same simulated datasets are also saved as CSV files in [`data/`](data/) (see [`data/README.md`](data/README.md) for a description of every file and column), so you can open them in Excel, R, SPSS or jamovi. The notebooks do not need these files to run.
 - Clinical thresholds (for example NEWS2 bands or alert rules) are editable parameters. Local guidelines and institutional protocols take precedence.
-- Never upload identifiable patient information to Colab or to this repository. Analyse real data only with institutional approval and after de-identification (see Chapter 8 and Appendix A of the book).
+- Never upload identifiable patient information to Colab or to this repository. Analyze real data only with institutional approval and after de-identification (see Chapter 8 and Appendix A of the book).
 
 ## Versions
 
@@ -63,8 +63,8 @@ Corrections after publication are listed in the [releases](https://github.com/y3
 
 Open an [issue](https://github.com/y3korea/ksair-digital-healthcare-for-nurses/issues) with the chapter number, the cell that failed and the error message.
 
-## Licence and citation
+## License and citation
 
-- Code in this repository: MIT Licence (see `LICENSE`).
+- Code in this repository: MIT License (see `LICENSE`).
 - The text of the book is protected by copyright and is not part of this repository.
 - To cite the notebooks, use the **Cite this repository** button (from `CITATION.cff`).
